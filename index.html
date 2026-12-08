@@ -1276,7 +1276,7 @@ const linea = (...partes) => { const l = document.createElement("span"); l.class
 const color = (clase, t) => { const e = document.createElement("span"); e.className = clase; e.textContent = t; return e; };
 const salida = () => {
 cmd.classList.remove("teclea");
-linea("[main 25dic] " + msj);
+linea("[main 07dic] " + msj);
 luego(() => { linea(" 1 file changed, ", color("mas", "∞ insertions(+)"), ", ", color("menos", "0 deletions(-)")); seguir($("btn-repetir")); }, reducirMov ? 0 : 350);
 };
 if (reducirMov) { cmd.textContent = orden; salida(); return; }
